@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=650&lines=B.Sc.+(Honours)+Data+Science+%40+University+of+Mumbai;Building+ML+pipelines+for+credit+risk+%26+finance;Turning+messy+data+into+decision-ready+insight" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=650&lines=Bachelor+in+Data+Science+%40+University+of+Mumbai;Building+ML+pipelines+for+credit+risk+%26+finance;Turning+messy+data+into+decision-ready+insight" alt="Typing SVG" />
 
 </div>
 
